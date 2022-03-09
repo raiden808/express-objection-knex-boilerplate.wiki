@@ -9,7 +9,10 @@ I got a sudden shower thought and decided to build my own backend boilerplate fo
 https://github.com/raiden808/express-objection-knex-boilerplate
 
 
-### Notable Tech Stack
-* Objection.js(SQL ORM)
-* TS(Who doesn't love TS?)
+### Packages
+* Objection.js (ORM)
+* Knex (Query Builder)
+* TS (Who doesn't love TS?)
+* CORS ( I Hate CORS)
+
 
