@@ -1,5 +1,5 @@
 
-#Simple TS Boiler Plate
+# Simple TS Boiler Plate
 
 
 
@@ -7,3 +7,9 @@
 I got a sudden shower thought and decided to build my own backend boilerplate for my own personal projects.
 
 https://github.com/raiden808/express-objection-knex-boilerplate
+
+
+### Notable Tech Stack
+* Objection.js(SQL ORM)
+* TS(Who doesn't love TS?)
+
