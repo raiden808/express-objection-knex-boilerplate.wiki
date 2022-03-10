@@ -25,7 +25,7 @@ Objection is built on top of Knex.js which is an SQL query builder library.
 
 ### The Folder Structure
 
-An attempt to follow the Model Viewer Controller model folder template.
+An attempt to follow the Model Viewer Controller folder template.
 
 Functions, Routes, Service and Controllers are isolated for a non cluttered files system.
 <img style="float: right;" src="https://user-images.githubusercontent.com/19511252/157653382-4e904a89-d3c6-4dd0-89b2-994860c9ed50.png">
