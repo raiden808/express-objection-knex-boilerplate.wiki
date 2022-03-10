@@ -47,6 +47,7 @@ Just simple "add" function for my todo list. This is where the validation happen
 logic should always happen inside here, not in the controller file.
 
 I'm using Transactions whenever I do Add or Update function. In order to rollback whenever there's an error.
-![image](4e364db892b1b452ae6ae770/880543fabbd38df4d260b9e6.png)
+![880543fabbd38df4d260b9e6](https://user-images.githubusercontent.com/19511252/157654433-deeb5df4-1795-45cc-9b56-8e51a2a9f3b2.png)
+
 
 ### That's it folks <3 <3 <3 
