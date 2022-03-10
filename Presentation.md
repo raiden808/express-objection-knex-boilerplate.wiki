@@ -32,7 +32,7 @@ Functions, Routes, Service and Controllers are isolated for a non cluttered file
 
 
 
-### Just Some Basic Features
+### A Quick Rundown on its Basic Features
 
 I'm trying to do a simple Todo List app, just to test out my boilerplate.
 
