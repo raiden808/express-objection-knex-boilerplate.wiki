@@ -2,17 +2,49 @@
 # Simple TS Boiler Plate
 
 
-
 ### How it Started.
 I got a sudden shower thought and decided to build my own backend boilerplate for my own personal projects.
 
 https://github.com/raiden808/express-objection-knex-boilerplate
 
 
-### Packages
-* Objection.js (ORM)
-* Knex (Query Builder)
-* TS (Who doesn't love TS?)
-* CORS ( I Hate CORS)
+### Notable Packages
+* Objection (ORM)
+* TypeScript (Who doesn't love TS?)
+* Express JS
+
+### Why Choose those Packages?
+
+Objection - You get all the benefits of an SQL query builder but also a powerful set of tools for working with relations, transactions, CRUD functions and data modeling.
+
+Objection is built on top of Knex.js which is an SQL query builder library.
+
+TypeScript - I wanted to make my codes more Predictable, with the help of it, everything stays the way it was initially defined.
+
+Express - Personally I find it simple to use this framework, it has been around for quite some time now and has many resources available.
+
+### The Folder Structure
+
+An attempt to follow the Model Viewer Controller model folder template.
+
+Functions, Routes, Service and Controllers are isolated for a non cluttered files system.
+![image](cedd4800a51c0feda67228fa/b7ca43f784b29ff4c37c509a.png)
 
 
+
+### Just Some Basic Features
+
+I'm trying to do a simple Todo List app, just to test out my boilerplate.
+
+### Controller
+Just simple "add" function for my todo list. This is where the validation happens.
+![image](e89b434f99d3a60118213278/909b4cc3908436be5845b585.png)
+
+
+### Service
+logic should always happen inside here, not in the controller file.
+
+I'm using Transactions whenever I do Add or Update function. In order to rollback whenever there's an error.
+![image](4e364db892b1b452ae6ae770/880543fabbd38df4d260b9e6.png)
+
+### That's it folks <3 <3 <3 
