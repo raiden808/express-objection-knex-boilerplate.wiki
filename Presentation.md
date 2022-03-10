@@ -33,13 +33,14 @@ Functions, Routes, Service and Controllers are isolated for a non cluttered file
 
 
 
-### A Quick Rundown on its Basic Features
+### A Quick Rundown on some Basic Features
 
 I'm trying to do a simple Todo List app, just to test out my boilerplate.
 
 ### Controller
 Just simple "add" function for my todo list. This is where the validation happens.
-![image](e89b434f99d3a60118213278/909b4cc3908436be5845b585.png)
+![909b4cc3908436be5845b585](https://user-images.githubusercontent.com/19511252/157653904-064eae6f-1de1-4367-a316-3d95b7c87938.png)
+
 
 
 ### Service
