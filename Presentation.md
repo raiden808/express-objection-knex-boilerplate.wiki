@@ -15,13 +15,13 @@ https://github.com/raiden808/express-objection-knex-boilerplate
 
 ### Why Choose those Packages?
 
-Objection - You get all the benefits of an SQL query builder but also a powerful set of tools for working with relations, transactions, CRUD functions and data modeling.
+**Objection** - You get all the benefits of an SQL query builder but also a powerful set of tools for working with relations, transactions, CRUD functions and data modeling.
 
 Objection is built on top of Knex.js which is an SQL query builder library.
 
-TypeScript - I wanted to make my codes more predictable, with the help of it, everything stays the way it was initially defined.
+**TypeScript** - I wanted to make my codes more predictable, with the help of it, everything stays the way it was initially defined.
 
-Express - Personally I find it simple to use this framework, it has been around for quite some time now and has many resources available.
+**Express** - Personally I find it simple to use this framework, it has been around for quite some time now and has many resources available.
 
 ### The Folder Structure
 
